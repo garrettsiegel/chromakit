@@ -201,4 +201,4 @@ Release notes live in the [changelog](https://github.com/garrettsiegel/chromakit
 
 ## License
 
-MIT © [Garrett Siegel](https://github.com/garrettsiegel)
+MIT © [Garrett Siegel](https://garrettsiegel.com/)
